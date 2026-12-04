@@ -10,7 +10,7 @@
     "last_open_date": "2026-07-08",
     "last_close_date": "2026-12-03",
     "alert_date": "2026-12-04",
-    "up_tier": 4,
+    "up_tier": 5,
     "down_tier": 0
   },
   "285A.T": {
@@ -88,14 +88,14 @@
     "last_close_date": "2026-12-03",
     "alert_date": "2026-12-04",
     "up_tier": 0,
-    "down_tier": 0
+    "down_tier": 1
   },
   "6758.T": {
     "last_open_date": "2026-07-08",
     "last_close_date": "2026-12-03",
     "alert_date": "2026-12-04",
     "up_tier": 0,
-    "down_tier": 0
+    "down_tier": 1
   },
   "7974.T": {
     "last_open_date": "2026-07-08",
